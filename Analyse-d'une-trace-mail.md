@@ -101,13 +101,21 @@ Illustration :
   - **Adresse destinataire** : `tutu`.  
   - **Données** : Le contenu du mail envoyé apparaît clairement dans la commande `DATA`.
 
+Illustration : 
+
+![Capture d'écran 2024-12-15 211745](https://github.com/user-attachments/assets/4bd9f506-c7bd-457a-ba11-2a3021ef334f)
+
 ---
 
 #### **2. Présentation de la lecture du mail (IMAP) :**
 - **Lecture** : La trace montre l'accès à la boîte de réception, la récupération des messages avec `FETCH`, et la confirmation de déconnexion avec `LOGOUT`.  
 - **Informations importantes** :  
   - Les commandes **SELECT INBOX** et **FETCH** permettent de lire le message.  
-  - Le contenu récupéré inclut les en-têtes et le texte du mail.  
+  - Le contenu récupéré inclut les en-têtes et le texte du mail.
+
+Illustration : 
+
+![Capture d'écran 2024-12-15 212028](https://github.com/user-attachments/assets/a56fa5b0-dbdb-48c8-9a2c-cff81a208f2a)
 
 ---
 
