@@ -16,10 +16,9 @@ La deuxième concerne la lecture du mail et j'ai donc utilisé la commande ```te
 
 ![Capture d'écran 2024-12-15 205024](https://github.com/user-attachments/assets/25a99c72-3168-4a51-9ff6-79163f7d5f1c)
 
+**NB: Si les captures ne sont pas très lisibles, ne pas hésitez à les ouvrir dans un onglet à part.**
 
-
-
-
+---
 
 ### **Compétences générales pour chaque AA**
 
