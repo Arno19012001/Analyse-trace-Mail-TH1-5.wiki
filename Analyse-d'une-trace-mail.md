@@ -43,13 +43,16 @@ Illustration :
   
 ![Capture d'écran 2024-12-15 211745](https://github.com/user-attachments/assets/4ec41998-eb09-4960-973f-f67852915727)
 
-
 **Pour IMAP (Trace 2)** :  
 1. **Connexion TCP** entre le client et le serveur.  
 2. **LOGIN** : Authentification de l'utilisateur.  
 3. **SELECT INBOX** : Accès à la boîte de réception.  
 4. **FETCH** : Récupération des mails.  
-5. **LOGOUT** : Fermeture de la session IMAP.  
+5. **LOGOUT** : Fermeture de la session IMAP.
+
+Illustration : 
+
+![Capture d'écran 2024-12-15 212028](https://github.com/user-attachments/assets/ddc5d2fb-5de3-46cd-8591-cdd2ef70432f)
 
 ---
 
