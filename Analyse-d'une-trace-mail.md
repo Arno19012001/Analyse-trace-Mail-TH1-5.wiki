@@ -1,4 +1,13 @@
-## **Analyse des traces Wireshark pour le mail**  
+## **Analyse des traces Wireshark pour le mail** 
+
+### **Captures d'écran des traces :** 
+
+Les 2 captures réalisées ont été prise entre le switch et le serveur mail.
+
+La première concerne l'envoi du mail et j'ai donc utilisé la commande ```telnet mail.woodytoys.lab 25```
+
+
+
 ### **Compétences générales pour chaque AA**
 
 #### **1. La trace présente un échange intéressant illustrant le protocole choisi :**
