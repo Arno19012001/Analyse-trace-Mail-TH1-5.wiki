@@ -1,5 +1,7 @@
 ## **Analyse des traces Wireshark pour le mail** 
 
+---
+
 ### **Captures d'écran des traces :** 
 
 Les 2 captures réalisées ont été prise entre le switch et le serveur mail.
