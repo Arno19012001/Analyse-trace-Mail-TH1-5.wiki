@@ -41,7 +41,8 @@ La deuxième concerne la lecture du mail et j'ai donc utilisé la commande ```te
 
 Illustration : 
   
-![Capture d'écran 2024-12-15 211547](https://github.com/user-attachments/assets/e791e6d3-c860-4345-a062-d33f09c12369)
+![Capture d'écran 2024-12-15 211745](https://github.com/user-attachments/assets/4ec41998-eb09-4960-973f-f67852915727)
+
 
 **Pour IMAP (Trace 2)** :  
 1. **Connexion TCP** entre le client et le serveur.  
