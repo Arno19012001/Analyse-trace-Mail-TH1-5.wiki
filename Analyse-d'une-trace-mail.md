@@ -37,7 +37,11 @@ La deuxième concerne la lecture du mail et j'ai donc utilisé la commande ```te
 3. **MAIL FROM** : Définition de l'expéditeur.  
 4. **RCPT TO** : Définition du destinataire.  
 5. **DATA** : Envoi du contenu du mail.  
-6. **QUIT** : Fin de la session SMTP.  
+6. **QUIT** : Fin de la session SMTP.
+
+Illustration : 
+  
+![Capture d'écran 2024-12-15 211547](https://github.com/user-attachments/assets/e791e6d3-c860-4345-a062-d33f09c12369)
 
 **Pour IMAP (Trace 2)** :  
 1. **Connexion TCP** entre le client et le serveur.  
