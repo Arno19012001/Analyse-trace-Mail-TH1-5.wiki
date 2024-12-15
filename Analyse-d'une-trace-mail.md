@@ -6,6 +6,19 @@ Les 2 captures réalisées ont été prise entre le switch et le serveur mail.
 
 La première concerne l'envoi du mail et j'ai donc utilisé la commande ```telnet mail.woodytoys.lab 25```
 
+![image](https://github.com/user-attachments/assets/6184b7ca-5a1b-42e6-bf10-d45c1f6ed84a)
+
+![Capture d'écran 2024-12-15 204957](https://github.com/user-attachments/assets/72180c47-3a17-4da4-b489-68af65ef0ffa)
+
+La deuxième concerne la lecture du mail et j'ai donc utilisé la commande ```telnet mail.woodytoys.lab 143```
+
+![image](https://github.com/user-attachments/assets/f19722b5-69ea-47ec-b01b-c7a846157838)
+
+![Capture d'écran 2024-12-15 205024](https://github.com/user-attachments/assets/25a99c72-3168-4a51-9ff6-79163f7d5f1c)
+
+
+
+
 
 
 ### **Compétences générales pour chaque AA**
